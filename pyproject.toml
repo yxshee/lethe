@@ -10,7 +10,7 @@ readme = "README.md"
 requires-python = ">=3.12,<3.13"
 dependencies = [
   "chromadb>=1.2,<2",
-  "cryptography>=45,<48",
+  "cryptography>=50.0.0,<52",
   "fastapi>=0.116,<1",
   "pinecone>=9.1.0",
   "pydantic>=2.11,<3",
