@@ -5,7 +5,7 @@ from collections.abc import Sequence
 from contextlib import suppress
 from datetime import UTC, datetime
 from threading import RLock
-from typing import Any, cast
+from typing import Any
 
 from pinecone import Index, Pinecone, ServerlessSpec
 
@@ -60,7 +60,7 @@ class PineconeStore:
             handle = self._client.index(host=self._index_host)
         else:
             handle = self._client.index(name=self.INDEX_NAME)
-        return cast(Index, handle)
+        return handle
 
     @classmethod
     def physical_id(
