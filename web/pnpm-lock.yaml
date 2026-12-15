@@ -28,8 +28,8 @@ importers:
         specifier: 14.6.1
         version: 14.6.1(@testing-library/dom@10.4.1)
       '@types/node':
-        specifier: 24.13.3
-        version: 24.13.3
+        specifier: 26.6.12
+        version: 26.6.12
       '@types/react':
         specifier: 19.2.17
         version: 19.2.17
@@ -38,7 +38,7 @@ importers:
         version: 19.2.3(@types/react@19.2.17)
       '@vitejs/plugin-react':
         specifier: 6.0.3
-        version: 6.0.3(vite@8.1.7(@types/node@24.13.3))
+        version: 6.0.3(vite@8.1.7(@types/node@26.6.12))
       jsdom:
         specifier: 29.1.1
         version: 29.1.1
@@ -50,10 +50,10 @@ importers:
         version: 5.9.3
       vite:
         specifier: 8.1.7
-        version: 8.1.7(@types/node@24.13.3)
+        version: 8.1.7(@types/node@26.6.12)
       vitest:
         specifier: 4.1.12
-        version: 4.1.12(@types/node@24.13.3)(jsdom@29.1.1)(vite@8.1.7(@types/node@24.13.3))
+        version: 4.1.12(@types/node@26.6.12)(jsdom@29.1.1)(vite@8.1.7(@types/node@26.6.12))
 
 packages:
 
@@ -85,6 +85,10 @@ packages:
 
   '@babel/runtime@7.29.17':
     resolution: {integrity: sha512-CvlZdpED5dsu21yK0DfpXksJWt1zeW09lY49hp7P9cA5Qedx/QkwEs1PfluSJjijH9i94oT9LmtgGWlPY8ISzw==}
+    engines: {node: '>=6.9.0'}
+
+  '@babel/runtime@7.29.19':
+    resolution: {integrity: sha512-+JezpAGYSxs8/Yd+4fNxF/LkLzqd/YXn6RGpTsU4peX1EhXkUUYJ/A4fgEDh74BRCaznV/1jaN7ovUS+xN/Hbg==}
     engines: {node: '>=6.9.0'}
 
   '@bramus/specificity@2.4.5':
@@ -317,8 +321,8 @@ packages:
   '@types/estree@1.0.11':
     resolution: {integrity: sha512-YBdNe5JcjYR0sPhJW1QIeRCmI11YhYvaRuGCs9+WCeTTb+Yhb2BE2XMe5/wAqF10FK5g3+q1PDhQABfT7aX0gg==}
 
-  '@types/node@24.13.3':
-    resolution: {integrity: sha512-Dh8vAsV36ig5wa9OX4pXvMc9D3Veibfw2wix0CUwYODLD8nkj9UsLjASr49nPg+2eKzxhBV+v7L8pXvT4e639Q==}
+  '@types/node@26.6.12':
+    resolution: {integrity: sha512-h66s0eBOU3ft10iH445vz5xkINr7pxStqYUwrKDsTPlSFX8cpr95NvPL7//EXRZSWHAS5lhQMp+sRWO5a3teXg==}
 
   '@types/react-dom@19.2.3':
     resolution: {integrity: sha512-jp2L/eY6fn+KgVVQAOqYItbF0VY/YApe5Mz2F0aykSO8gx31bYCZyvSeYxCHKvzHG5eZjc+zyaS5BrBWya2+kQ==}
@@ -795,8 +799,8 @@ packages:
     engines: {node: '>=14.17'}
     hasBin: true
 
-  undici-types@7.18.2:
-    resolution: {integrity: sha512-AsuCzffGHJybSaRrmr5eHr81mwJU3kjw6M+uprWvCXiNeN9SOGwQ3Jn8jb8m3Z6izVgknn1R0FTCEAP2QrLY/w==}
+  undici-types@8.9.0:
+    resolution: {integrity: sha512-KTDyRTYX8sWmKXAikPHHSyc63CRPETMctyjKFupcC6OBLXT3xsN0e9aF7m+mIXutFWpUXuedtowG7iLOzp0kQg==}
 
   undici@7.30.5:
     resolution: {integrity: sha512-i3Q7zyqV+qOwVSWUtILr0mXTQt0oUevFobbyCKiQ2MZKgYufbel4+RtdTcfvFt89g0kIaLkTzuYsNZNrUNnwHA==}
@@ -958,6 +962,8 @@ snapshots:
 
   '@babel/runtime@7.29.17': {}
 
+  '@babel/runtime@7.29.19': {}
+
   '@bramus/specificity@2.4.5':
     dependencies:
       css-tree: 3.2.1
@@ -1098,7 +1104,7 @@ snapshots:
   '@testing-library/dom@10.4.1':
     dependencies:
       '@babel/code-frame': 7.29.17
-      '@babel/runtime': 7.29.17
+      '@babel/runtime': 7.29.19
       '@types/aria-query': 5.0.4
       aria-query: 5.3.0
       dom-accessibility-api: 0.5.16
@@ -1145,9 +1151,9 @@ snapshots:
 
   '@types/estree@1.0.11': {}
 
-  '@types/node@24.13.3':
+  '@types/node@26.6.12':
     dependencies:
-      undici-types: 7.18.2
+      undici-types: 8.9.0
 
   '@types/react-dom@19.2.3(@types/react@19.2.17)':
     dependencies:
@@ -1157,10 +1163,10 @@ snapshots:
     dependencies:
       csstype: 3.2.4
 
-  '@vitejs/plugin-react@6.0.3(vite@8.1.7(@types/node@24.13.3))':
+  '@vitejs/plugin-react@6.0.3(vite@8.1.7(@types/node@26.6.12))':
     dependencies:
       '@rolldown/pluginutils': 1.1.2
-      vite: 8.1.7(@types/node@24.13.3)
+      vite: 8.1.7(@types/node@26.6.12)
 
   '@vitest/expect@4.1.12':
     dependencies:
@@ -1171,13 +1177,13 @@ snapshots:
       chai: 6.3.0
       tinyrainbow: 3.2.1
 
-  '@vitest/mocker@4.1.12(vite@8.1.7(@types/node@24.13.3))':
+  '@vitest/mocker@4.1.12(vite@8.1.7(@types/node@26.6.12))':
     dependencies:
       '@vitest/spy': 4.1.12
       estree-walker: 3.0.3
       magic-string: 0.30.21
     optionalDependencies:
-      vite: 8.1.7(@types/node@24.13.3)
+      vite: 8.1.7(@types/node@26.6.12)
 
   '@vitest/pretty-format@4.1.12':
     dependencies:
@@ -1560,13 +1566,13 @@ snapshots:
 
   typescript@5.9.3: {}
 
-  undici-types@7.18.2: {}
+  undici-types@8.9.0: {}
 
   undici@7.30.5: {}
 
   uri-js-replace@1.0.3: {}
 
-  vite@8.1.7(@types/node@24.13.3):
+  vite@8.1.7(@types/node@26.6.12):
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
@@ -1574,13 +1580,13 @@ snapshots:
       rolldown: 1.1.8
       tinyglobby: 0.2.17
     optionalDependencies:
-      '@types/node': 24.13.3
+      '@types/node': 26.6.12
       fsevents: 2.3.3
 
-  vitest@4.1.12(@types/node@24.13.3)(jsdom@29.1.1)(vite@8.1.7(@types/node@24.13.3)):
+  vitest@4.1.12(@types/node@26.6.12)(jsdom@29.1.1)(vite@8.1.7(@types/node@26.6.12)):
     dependencies:
       '@vitest/expect': 4.1.12
-      '@vitest/mocker': 4.1.12(vite@8.1.7(@types/node@24.13.3))
+      '@vitest/mocker': 4.1.12(vite@8.1.7(@types/node@26.6.12))
       '@vitest/pretty-format': 4.1.12
       '@vitest/runner': 4.1.12
       '@vitest/snapshot': 4.1.12
@@ -1597,10 +1603,10 @@ snapshots:
       tinyexec: 1.5.1
       tinyglobby: 0.2.17
       tinyrainbow: 3.2.1
-      vite: 8.1.7(@types/node@24.13.3)
+      vite: 8.1.7(@types/node@26.6.12)
       why-is-node-running: 2.3.0
     optionalDependencies:
-      '@types/node': 24.13.3
+      '@types/node': 26.6.12
       jsdom: 29.1.1
     transitivePeerDependencies:
       - msw
